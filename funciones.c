@@ -2,7 +2,7 @@
 
 void logear(char* log)
 {
-    FILE * archivo = fopen("/home/damian/Escritorio/telecomunicaciones/Internet/File Server3/logs.txt", "a");
+    FILE * archivo = fopen("logs.txt", "a");
 
     if (archivo == NULL)
         perror("Error al abrir el archivo");
